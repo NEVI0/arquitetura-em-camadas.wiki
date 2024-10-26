@@ -38,4 +38,4 @@ INFNET, Instituto. O que é e como fazer arquitetura de software em camadas? Dis
 
 ## Autores
 
-_Névio C. Magagnin e Willian Cardoso_
+_Névio C. Magagnin e Willian E. Cardoso_

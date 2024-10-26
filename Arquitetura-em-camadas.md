@@ -26,4 +26,4 @@ A arquitetura em camadas organiza a estrutura de sistemas de software em diferen
 
 ## Referências
 
-refdafsd
+MENEGUEL, Eduardo. Arquitetura em camadas. 2024. Disponível em: https://storage.satc.edu.br/arquivos/docentes/5135/20242/files/Aula%207%20-%20Arquitetura%20em%20camadas_pptx%20(3).pdf. Acesso em: 21 out. 2024.

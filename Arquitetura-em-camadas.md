@@ -27,3 +27,9 @@ A arquitetura em camadas organiza a estrutura de sistemas de software em diferen
 ## Referências
 
 MENEGUEL, Eduardo. Arquitetura em camadas. 2024. Disponível em: https://storage.satc.edu.br/arquivos/docentes/5135/20242/files/Aula%207%20-%20Arquitetura%20em%20camadas_pptx%20(3).pdf. Acesso em: 21 out. 2024.
+
+DNC, Escola. O que é arquitetura em camadas e como funciona? 2022. Disponível em: https://www.escoladnc.com.br/blog/arquitetura-em-camadas-fundamentos-e-aplicacoes-na-engenharia-de-software/#:~:text=A%20arquitetura%20em%20camadas%20%C3%A9%20uma%20abordagem%20crucial%20para%20o,e%20a%20modularidade%20do%20sistema. Acesso em: 18 out. 2024.
+
+VALENTE, Marco. Engenharia de Software Moderna. 2022. Disponível em: https://engsoftmoderna.info/cap7.html#:~:text=Dentre%20outras%20aplica%C3%A7%C3%B5es%2C%20arquiteturas%20em,rede%3B%20por%20exemplo%2C%20IP. Acesso em: 18 out. 2024.
+
+INFNET, Instituto. O que é e como fazer arquitetura de software em camadas? Disponível em: https://blog.infnet.com.br/arquitetura_software/o-que-e-e-como-fazer-arquitetura-de-software-em-camadas/#:~:text=Essa%20abordagem%20facilita%20a%20manuten%C3%A7%C3%A3o,o%20sistema%20como%20um%20todo. Acesso em: 14 out. 2024.
